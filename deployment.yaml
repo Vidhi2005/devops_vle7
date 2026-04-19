@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: vle7-deployment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: vle7
+  template:
+    metadata:
+      labels:
+        app: vle7
+    spec:
+      containers:
+      - name: vle7-container
+        image: vidhiagrawal12/vle7-app
+        ports:
+        - containerPort: 80
