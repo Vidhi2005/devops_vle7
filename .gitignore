@@ -1,3 +1,5 @@
 minikube-linux-amd64
 *.zip
 *.tar
+minikube-linux-amd64
+*.zip
